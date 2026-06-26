@@ -1,0 +1,165 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#00c6ff,#0072ff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.weather{
+    width: 430px;
+    padding: 30px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.3);
+    color: white;
+}
+
+.heading{
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 2rem;
+}
+
+.input{
+    margin-bottom: 20px;
+}
+
+.label{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.city_name{
+    width: 100%;
+    height: 50px;
+    margin-top: 10px;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    padding: 0 20px;
+    font-size: 17px;
+    text-align: center;
+    transition: .4s;
+}
+
+.city_name:focus{
+    transform: scale(1.03);
+    box-shadow: 0 0 15px white;
+}
+
+.btn{
+    width: 100%;
+    height: 50px;
+    border: none;
+    border-radius: 30px;
+    margin-bottom: 25px;
+    background: #fff;
+    color: #0072ff;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn:hover{
+    background: #0072ff;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.btn:active{
+    transform: scale(.97);
+}
+
+.result{
+    background: rgba(255,255,255,.2);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.temp{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.temperature{
+    font-size: 30px;
+    font-weight: bold;
+    color: yellow;
+}
+
+.box1{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.box1 div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,255,255,.15);
+    padding: 12px 15px;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.box1 div:hover{
+    transform: translateX(5px);
+    background: rgba(255,255,255,.3);
+}
+
+.box1 h3{
+    font-size: 17px;
+}
+
+.box1 span{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.loader{
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: yellow;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink{
+    50%{
+        opacity: .3;
+    }
+}
+
+/* Mobile Responsive */
+
+@media(max-width:500px){
+
+    .weather{
+        width:90%;
+        padding:20px;
+    }
+
+    .heading{
+        font-size:1.7rem;
+    }
+
+    .box1 h3{
+        font-size:15px;
+    }
+
+    .box1 span{
+        font-size:16px;
+    }
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="weather">
+      <div class="loader" style="display: none">Loading...</div>
+      <h1 class="heading">Weather App</h1>
+
+      <div class="input">
+        <label for="data" class="label" >Enter the city name</label> <br />
+        <input type="text" id="data" class="city_name" placeholder="Enter the city name"/>
+      </div>
+        <button class="btn">click me</button>
+
+      <div class="result">
+        <div class="temp">
+          <h3 style="display: inline">Temperature is</h3>
+          <span class="temperature"></span>
+        </div>
+        <div class="box1">
+          <div>
+            <h3 style="display: inline">Weather is :</h3>
+            <span class="weather-main"></span>
+          </div>
+
+          <div>
+            <h3 style="display: inline">Latitude is :</h3>
+            <span class="lat"></span>
+          </div>
+          <div>
+            <h3 style="display: inline">Longitude is :</h3>
+            <span class="lon"></span>
+          </div>
+
+          <div>
+            <h3 style="display: inline">Humidity is :</h3>
+            <span class="hum"></span>
+          </div>
+
+          <div>
+            <h3 style="display: inline">Wind Speed is :</h3>
+            <span class="wind_speed"> </span>
+          </div>
+        </div>
+      </div>
+    
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
